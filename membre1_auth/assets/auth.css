@@ -1,0 +1,94 @@
+
+/* AUTHENTICATION PAGES */
+
+.auth-card {
+    max-width: 620px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #e2eae5;
+    box-shadow: 0 8px 30px rgba(20, 70, 45, 0.08);
+    margin: 30px auto;
+}
+
+.auth-card h2 {
+    color: #10513f;
+    font-weight: 700;
+}
+
+.auth-card .form-label {
+    color: #26352e;
+    font-weight: 600;
+}
+
+.auth-card .form-control {
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.auth-card .btn {
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.auth-card a {
+    color: #176b55;
+    font-weight: 600;
+}
+
+/* PROFILE */
+
+.profile-card {
+    max-width: 650px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 8px 30px rgba(20, 70, 45, 0.08);
+}
+
+.profile-avatar {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #eaf4ef;
+}
+
+.profile-avatar-placeholder {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: #eaf4ef;
+    color: #176b55;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    margin: auto;
+}
+
+.profile-info {
+    background: #f5f8f6;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.profile-info p {
+    padding: 10px 0;
+    border-bottom: 1px solid #e2eae5;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.profile-info p:last-child {
+    border: none;
+}
+
+@media (max-width: 576px) {
+    .auth-card,
+    .profile-card {
+        padding: 22px;
+        margin: 15px auto;
+    }
+}
